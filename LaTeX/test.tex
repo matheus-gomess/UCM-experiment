@@ -1,0 +1,81 @@
+\documentclass[14pt]{extarticle}
+
+% Pacotes úteis
+\usepackage[utf8]{inputenc}    % Permite acentuação direta (ex: ç, ã, é)
+\usepackage[T1]{fontenc}       % Fonte em formato correto
+\usepackage{amsmath, amssymb}  % Símbolos e fórmulas matemáticas
+\usepackage{geometry}          % Ajusta margens
+\geometry{a4paper, margin=2cm}
+
+\begin{document}
+
+\section*{Movimento Circular Uniforme (MCU)}
+
+\subsection*{Definição}
+O \textbf{MCU} ocorre quando um corpo descreve uma trajetória circular mantendo sua 
+\textbf{velocidade angular} ($\omega$) constante. Isso significa que o corpo percorre 
+arcos iguais da circunferência em intervalos de tempo iguais.
+
+\subsection*{Grandezas principais}
+
+\begin{itemize}
+    \item \textbf{Velocidade angular ($\omega$):} 
+    \[
+        \omega = \frac{\Delta \theta}{\Delta t}
+    \]
+
+    \item \textbf{Velocidade tangencial ($v_t$):} 
+    \[
+        v_t = \omega \cdot r
+    \]
+
+    \item \textbf{Aceleração centrípeta ($a_c$):} 
+    \[
+        a_c = \frac{v_t^2}{r} = \omega^2 \cdot r
+    \]
+
+    \item \textbf{Força centrípeta ($F_c$):} 
+    \[
+        F_c = m \cdot a_c = m \cdot \frac{v_t^2}{r}
+    \]
+\end{itemize}
+
+\subsection*{Interpretação física}
+Sem essa força centrípeta, o objeto não “ficaria preso” à trajetória circular — 
+seguiria em linha reta (inércia de Newton).
+
+\section*{Força de Coriolis}
+
+\subsection*{O que é}
+A força de Coriolis é uma \textbf{força inercial (fictícia)} que aparece quando observamos 
+o movimento a partir de um \textbf{referencial em rotação}.  
+
+\begin{itemize}
+    \item Para um observador externo (inercial), o corpo segue sua trajetória retilínea normal.
+    \item Para o observador que está girando junto com o sistema, parece que o corpo sofre um desvio lateral.
+\end{itemize}
+
+\subsection*{Expressão matemática}
+\[
+    \vec{F}_c = -2 m \, (\vec{\omega} \times \vec{v})
+\]
+
+\subsection*{Efeito prático}
+Em pequena escala (como no experimento do círculo), vemos a bola sendo lançada em 
+linha reta, mas para quem está no círculo, ela parece “curvar” e não alcançar o alvo diretamente.  
+
+Em grande escala, esse mesmo conceito explica \textbf{fenômenos meteorológicos} (ciclones, furacões), 
+o desvio de ventos e correntes marítimas devido à rotação da Terra.
+
+\section*{Como conectar os dois conceitos no esboço}
+
+\begin{itemize}
+    \item O MCU é a base: a menina azul que gira a bola está em movimento circular, 
+    com velocidade tangencial e força centrípeta agindo.
+    \item Ao lançar a bola em direção à menina verde, para um observador externo (fora do círculo), 
+    a trajetória da bola é retilínea (inércia).
+    \item Mas, para quem está no referencial girando, a bola não chega onde deveria, 
+    porque surge o desvio aparente — explicado pela força de Coriolis.
+\end{itemize}
+
+\end{document}
